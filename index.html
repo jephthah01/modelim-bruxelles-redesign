@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="assets/logo.jpg">
+<title>Modelim Bruxelles — Wedding, Evening &amp; Occasion Dresses in Brussels</title>
+<meta name="description" content="Modelim Bruxelles is a family-run boutique for wedding dresses, evening gowns, quinceañera, gala and special-occasion dresses at Rue de Brabant 200, Brussels. Book a private fitting.">
+<meta name="theme-color" content="#4a0033">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Modelim Bruxelles">
+<meta property="og:title" content="Modelim Bruxelles — Elegance Made for Your Most Beautiful Moments">
+<meta property="og:description" content="Family-run Brussels boutique for wedding, evening, quinceañera, gala and special-occasion dresses, made to measure. Rue de Brabant 200, Brussels.">
+<meta property="og:image" content="assets/dress-03.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Modelim Bruxelles — Wedding, Evening &amp; Occasion Dresses">
+<meta name="twitter:description" content="Elegance made to measure in Brussels: wedding, evening, quinceañera, gala and special-occasion dresses. Book a private fitting.">
+<meta name="twitter:image" content="assets/dress-03.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fdf8f5; --surface:#ffffff; --ink:#33101f; --muted:#7d5a69;
+  --pink:#c2185b; --pink-bright:#e91e7a; --plum:#4a0033; --plum-deep:#380026;
+  --blush:#fbe9f1; --blush-2:#f6d7e4; --line:#efd9e2; --gold:#b3864d;
+  --shadow:0 24px 60px -24px rgba(74,0,51,.28);
+  --serif:"Playfair Display",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+}
+/* Light boutique palette is fixed — the design must look identical
+   to its preview on every device, including phones in dark mode. */
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12;margin:0}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.eyebrow{display:flex;align-items:center;gap:14px;letter-spacing:.32em;text-transform:uppercase;font-size:.72rem;font-weight:500;color:var(--pink);margin:0 0 14px}
+.sec{padding:96px 0}
+.sec-head{max-width:720px;margin-bottom:48px}
+.sec-head.center{margin-inline:auto;text-align:center}.sec-head.center .eyebrow{justify-content:center}.eyebrow::after{content:"";height:1px;width:44px;background:var(--gold)}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.1rem)}
+.sec-head h2 em{font-style:italic;color:var(--pink)}
+.sec-head p{color:var(--muted);font-size:1.05rem;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:13px 30px;border-radius:999px;border:1px solid var(--pink);background:var(--pink);color:#fff;text-decoration:none;font-family:var(--sans);font-size:.82rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:.3s}
+.btn:hover{background:var(--plum);border-color:var(--plum);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--pink)}
+.btn.ghost:hover{background:var(--pink);color:#fff}
+.btn.light{background:#fff;border-color:#fff;color:var(--plum)}
+.btn.light:hover{background:var(--blush-2);border-color:var(--blush-2)}
+/* announcement + header */
+.announce{background:var(--plum);color:#fbe9f1;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.announce .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+.announce a{color:#fff;text-decoration:none;font-weight:500}
+header{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:22px;padding:12px 0}
+.logo img{height:54px;width:auto;border-radius:8px}
+nav.main{display:flex;gap:20px;margin-left:auto}
+nav.main a{text-decoration:none;white-space:nowrap;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:400;padding:10px 2px;position:relative}
+nav.main a::after{content:"";position:absolute;left:0;bottom:4px;height:1px;width:0;background:var(--pink);transition:.3s}
+nav.main a:hover::after{width:100%}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface)}
+.lang button{border:0;background:transparent;color:var(--muted);font-family:var(--sans);font-size:.78rem;font-weight:500;letter-spacing:.08em;padding:9px 13px;min-height:38px;cursor:pointer}
+.lang button.on{background:var(--pink);color:#fff}
+.head-cta{min-height:44px;padding:10px 20px;white-space:nowrap}
+.burger{display:none;margin-left:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px;width:46px;height:46px;cursor:pointer;font-size:1.2rem;color:var(--ink)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 88% -10%,var(--blush-2),transparent 60%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;padding:72px 0 88px}
+.hero h1{font-size:clamp(2.7rem,6vw,4.7rem)}
+.hero h1 em{font-style:italic;color:var(--pink)}
+.hero .sub{color:var(--muted);font-size:1.14rem;max-width:520px;margin:24px 0 34px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:38px;margin-top:48px;padding-top:28px;border-top:1px solid var(--line);flex-wrap:wrap}
+.hero-stats b{font-family:var(--serif);font-size:1.9rem;font-weight:600;color:var(--pink);display:block;line-height:1}
+.hero-stats span{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero-art{position:relative}.hero-art::before{content:"";position:absolute;inset:-18px -18px auto auto;width:62%;height:78%;border:1px solid var(--gold);border-radius:220px 220px 18px 18px;opacity:.55}
+.hero-main{border-radius:220px 220px 18px 18px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5.1}
+.hero-main img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.hero-card{position:absolute;left:-64px;bottom:36px;width:44%;border:6px solid var(--bg);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:3/3.9}
+.hero-card img{width:100%;height:100%;object-fit:cover;object-position:center 12%}
+.hero-badge{position:absolute;right:-8px;top:34px;background:var(--plum);color:#fbe9f1;border-radius:14px;padding:14px 18px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;box-shadow:var(--shadow)}
+.hero-badge b{display:block;font-family:var(--serif);font-size:1.15rem;letter-spacing:0;text-transform:none;color:#fff}
+/* marquee */
+.marquee{background:var(--pink);color:#fff;overflow:hidden;padding:14px 0}
+.marquee-track{display:flex;gap:0;width:max-content;animation:slide 34s linear infinite;font-family:var(--serif);font-style:italic;font-size:1.15rem}
+.marquee-track span{padding:0 26px;white-space:nowrap}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split .ph{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/4.4}
+.split .ph img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.split h2{font-size:clamp(2rem,4vw,3rem)}
+.split h2 em{font-style:italic;color:var(--pink)}
+.split p{color:var(--muted);font-size:1.05rem}
+.ticks{list-style:none;padding:0;margin:26px 0 34px;display:grid;gap:12px}
+.ticks li{padding-left:34px;position:relative}
+.ticks li::before{content:"✦";position:absolute;left:0;color:var(--pink)}
+/* collections */
+.collections{background:var(--blush)}
+.col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.col-card{position:relative;border-radius:18px;overflow:hidden;text-decoration:none;aspect-ratio:3/3.9;box-shadow:var(--shadow);background:var(--plum)}
+.col-card img{width:100%;height:100%;object-fit:cover;object-position:center 14%;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.col-card:hover img{transform:scale(1.06)}
+.col-card .cap{position:absolute;inset:auto 0 0;padding:64px 26px 24px;background:linear-gradient(transparent,rgba(56,0,38,.88));color:#fff}
+.col-card h3{font-size:1.55rem}
+.col-card p{margin:6px 0 10px;color:#f6d7e4;font-size:.95rem}
+.col-card .go{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.col-card:nth-child(2){transform:translateY(34px)}
+.col-card:nth-child(5){transform:translateY(34px)}
+/* gallery */
+.feat{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:18px}
+.feat figure,.g-grid figure{margin:0;border-radius:16px;overflow:hidden;cursor:zoom-in;position:relative;background:var(--blush)}
+.feat img,.g-grid img{width:100%;height:100%;object-fit:cover;object-position:center 14%;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.feat figure:hover img,.g-grid figure:hover img{transform:scale(1.05)}
+.feat .tall{grid-row:span 2}.feat .wide{grid-column:span 2}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.filters button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:11px 22px;min-height:44px;font-family:var(--sans);font-size:.84rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:.25s}
+.filters button.on,.filters button:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+.g-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.g-grid figure{aspect-ratio:3/3.9}
+.g-grid figure.hide{display:none}
+.g-note{color:var(--muted);text-align:center;margin-top:28px}
+/* occasions */
+.occ{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.occ article{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.occ .im{aspect-ratio:16/10.5;overflow:hidden}
+.occ img{width:100%;height:100%;object-fit:cover;object-position:center 16%}
+.occ .tx{padding:24px 26px 28px}
+.occ h3{font-size:1.35rem;margin-bottom:8px}
+.occ p{color:var(--muted);margin:0}
+/* story */
+.story{background:var(--plum);color:#fbe9f1}
+.story .eyebrow{color:#f2a9c6}
+.story h2{color:#fff}
+.story h2 em{color:#f2a9c6}
+.story p{color:#eec9d9}
+.story .ph{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.story .ph img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
+.story blockquote{font-family:var(--serif);font-style:italic;font-size:1.35rem;margin:30px 0 0;padding-left:22px;border-left:2px solid var(--pink-bright);color:#fff}
+/* why */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface)}
+.why-grid article{padding:36px 32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why-grid .n{font-family:var(--serif);font-style:italic;color:var(--pink);font-size:1.1rem}
+.why-grid h3{font-size:1.3rem;margin:12px 0 8px}
+.why-grid p{color:var(--muted);margin:0}
+/* testimonials */
+.testi{background:var(--blush)}
+.testi-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.testi article{background:var(--surface);border-radius:18px;padding:42px;box-shadow:var(--shadow)}
+.stars{color:var(--gold);letter-spacing:.3em;font-size:1rem}
+.testi blockquote{font-family:var(--serif);font-size:1.45rem;font-style:italic;line-height:1.45;margin:18px 0}
+.testi cite{font-style:normal;letter-spacing:.16em;text-transform:uppercase;font-size:.82rem;color:var(--pink);font-weight:500}
+/* instagram */
+.ig-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.ig-grid a{border-radius:14px;overflow:hidden;aspect-ratio:3/3.7;display:block}
+.ig-grid img{width:100%;height:100%;object-fit:cover;object-position:center 14%;transition:transform .7s}
+.ig-grid a:hover img{transform:scale(1.07)}
+/* appointment */
+.appt{background:linear-gradient(160deg,var(--plum),var(--plum-deep));color:#fbe9f1}
+.appt h2{color:#fff}.appt h2 em{color:#f2a9c6}
+.appt-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:64px}
+.appt p{color:#eec9d9}
+.contact-rows{display:grid;gap:18px;margin:32px 0}
+.contact-rows a{color:#fff;text-decoration:none;font-size:1.1rem}
+.contact-rows small{display:block;letter-spacing:.22em;text-transform:uppercase;font-size:.7rem;color:#f2a9c6;margin-bottom:2px}
+form.card{background:var(--surface);color:var(--ink);border-radius:20px;padding:38px;box-shadow:var(--shadow)}
+form.card h3{font-size:1.6rem;margin-bottom:6px}
+form.card .hint{color:var(--muted);margin:0 0 24px}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-bottom:7px}
+input,select,textarea{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:13px 15px;font-family:var(--sans);font-size:1rem;min-height:50px}
+textarea{min-height:104px;resize:vertical}
+.full{grid-column:1/-1}
+.form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.form-msg{margin-top:16px;color:var(--pink);font-weight:400;min-height:1.4em}
+/* footer */
+footer{background:var(--plum-deep);color:#eec9d9;padding:76px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:54px}
+footer .logo img{height:64px}
+footer h4{color:#fff;font-family:var(--serif);font-weight:500;font-size:1.15rem;margin:0 0 18px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+footer a{color:#eec9d9;text-decoration:none;padding:4px 0;display:inline-block}
+footer a:hover{color:#fff}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.socials a{border:1px solid #6b2149;border-radius:999px;padding:9px 18px;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}
+.foot-bar{border-top:1px solid #57173d;padding:22px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.9rem}
+/* lightbox */
+dialog#lightbox{border:0;padding:0;background:transparent;max-width:none;width:100vw;height:100dvh}
+dialog#lightbox::backdrop{background:rgba(28,0,19,.94)}
+.lb-in{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:22px}
+.lb-in img{max-width:min(94vw,860px);max-height:78dvh;width:auto;height:auto;object-fit:contain;border-radius:12px;box-shadow:var(--shadow)}
+.lb-bar{display:flex;gap:12px;align-items:center;color:#fbe9f1}
+.lb-bar button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;min-width:48px;min-height:48px;padding:10px 20px;cursor:pointer;font-family:var(--sans);font-size:.9rem}
+.lb-bar button:hover{background:var(--pink)}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.marquee-track{animation:none}html{scroll-behavior:auto}}
+@media(max-width:1180px){nav.main{gap:14px}nav.main a{font-size:.74rem;letter-spacing:.1em}}
+@media(max-width:1020px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px 24px 26px;border-bottom:1px solid var(--line);gap:6px}
+  nav.main.open{display:flex}
+  nav.main a{padding:13px 2px;font-size:1rem}
+  .burger{display:block}
+  .head-cta{display:none}
+  .hero-grid,.split,.appt-grid{grid-template-columns:1fr;gap:44px}
+  .hero-card{left:8px}
+  .col-grid,.occ,.why-grid{grid-template-columns:1fr 1fr}
+  .col-card:nth-child(2),.col-card:nth-child(5){transform:none}
+  .feat{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .g-grid{grid-template-columns:repeat(3,1fr)}
+  .ig-grid{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .sec{padding:64px 0}
+  .announce .wrap{justify-content:center;text-align:center}
+  .announce .hide-s{display:none}
+  .logo img{height:44px}
+  .lang button{padding:9px 9px}
+  .hero-grid{padding:44px 0 64px}
+  .hero-stats{gap:24px}
+  .col-grid,.occ,.why-grid,.testi-grid,.f-grid{grid-template-columns:1fr}
+  .col-card{aspect-ratio:3/3.4}
+  .g-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .feat{grid-auto-rows:170px;gap:12px}
+  .ig-grid{gap:10px}
+  form.card{padding:26px 22px}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{right:6px;top:16px}
+}
+</style>
+</head>
+<body>
+<div class="announce"><div class="wrap">
+  <span data-i18n="announce">Private fittings by appointment · Rue de Brabant 200, Brussels</span>
+  <span class="hide-s"><a href="tel:+32472580626">+32 472 58 06 26</a></span>
+</div></div>
+
+<header><div class="wrap header-in">
+  <a class="logo" href="#top" aria-label="Modelim Bruxelles"><img src="assets/logo.jpg" alt="Modelim Bruxelles logo"></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav class="main" id="nav">
+    <a href="#top" data-i18n="nav_home">Home</a>
+    <a href="#about" data-i18n="nav_about">About Us</a>
+    <a href="#dresses" data-i18n="nav_dresses">Our Dresses</a>
+    <a href="#dresses" data-filter-link="wedding" data-i18n="nav_wedding">Wedding</a>
+    <a href="#dresses" data-filter-link="evening" data-i18n="nav_evening">Evening</a>
+    <a href="#occasions" data-i18n="nav_occasions">Special Occasions</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language / Langue / Taal">
+    <button type="button" data-lang="fr">FR</button>
+    <button type="button" data-lang="en" class="on">EN</button>
+    <button type="button" data-lang="nl">NL</button>
+  </div>
+  <a class="btn head-cta" href="#appointment" data-i18n="book">Book an Appointment</a>
+</div></header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="eyebrow" data-i18n="hero_eyebrow">Modelim Bruxelles · Maison de robes</p>
+    <h1 data-i18n-html="hero_h1">Elegance Made for Your <em>Most Beautiful Moments.</em></h1>
+    <p class="sub" data-i18n="hero_sub">Discover beautiful dresses designed to make every special occasion unforgettable. Find the perfect style for your most treasured moments at Modelim Bruxelles.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="#collections" data-i18n="hero_cta1">Discover Our Collection</a>
+      <a class="btn ghost" href="#appointment" data-i18n="book">Book an Appointment</a>
+    </div>
+    <div class="hero-stats">
+      <div><b>150+</b><span data-i18n="stat_clients">Happy clients</span></div>
+      <div><b>250</b><span data-i18n="stat_creations">Our creations</span></div>
+      <div><b>7/7</b><span data-i18n="stat_open">Open every day</span></div>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="hero-main"><img src="assets/dress-03.jpg" alt="Champagne Modelim ballgown with full embroidered skirt" fetchpriority="high"></div>
+    <div class="hero-card"><img src="assets/lace-bride.jpg" alt="Modelim bride in a lace wedding dress holding a bouquet"></div>
+    <div class="hero-badge"><span data-i18n="badge_top">Sur-mesure</span><b data-i18n="badge_main">Made to measure in Brussels</b></div>
+  </div>
+</div></section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<!-- INTRO -->
+<section class="sec" id="about"><div class="wrap split">
+  <div class="ph rv"><img src="assets/boutique.jpg" alt="Inside the Modelim Bruxelles boutique, rails of wedding and evening dresses" loading="lazy"></div>
+  <div class="rv">
+    <p class="eyebrow" data-i18n="about_eyebrow">À propos · About Modelim</p>
+    <h2 data-i18n-html="about_h2">More Than a Boutique, <em>a Family Passion for Elegance.</em></h2>
+    <p data-i18n="about_p1">Modelim Bruxelles is, above all, a family adventure born of a passion for haute couture and elegance. For several years our house has dressed life's most precious moments: weddings, quinceañeras, gala evenings, baptisms and artistic performances.</p>
+    <p data-i18n="about_p2">Every dress is carefully selected or created with love by a close-knit team — mum, dad and their sons — united by the same demand for quality and service. From the accessible dream to the exceptional, our collections welcome every budget, without ever compromising on style.</p>
+    <ul class="ticks">
+      <li data-i18n="tick1">Each client welcomed as a guest of honour</li>
+      <li data-i18n="tick2">Made-to-measure creations, shaped around your inspiration</li>
+      <li data-i18n="tick3">Styles for every occasion and every budget</li>
+    </ul>
+    <a class="btn" href="#story" data-i18n="about_cta">Discover Our Story</a>
+  </div>
+</div></section>
+
+<!-- COLLECTIONS -->
+<section class="sec collections" id="collections"><div class="wrap">
+  <div class="sec-head center rv">
+    <p class="eyebrow" data-i18n="col_eyebrow">Nos collections</p>
+    <h2 data-i18n-html="col_h2">Explore Our <em>Collections</em></h2>
+    <p data-i18n="col_p">Six universes of dresses, one promise: the silhouette that makes your moment unforgettable.</p>
+  </div>
+  <div class="col-grid">
+    <a class="col-card rv" href="#dresses" data-filter-link="wedding"><img src="assets/white-ballgown.jpg" alt="White Modelim wedding ballgown" loading="lazy"><div class="cap"><h3 data-i18n="c_wedding">Wedding Dresses</h3><p data-i18n="c_wedding_p">Lace, tulle and timeless silhouettes for your day.</p><span class="go" data-i18n="view_col">View collection →</span></div></a>
+    <a class="col-card rv" href="#dresses" data-filter-link="evening"><img src="assets/emerald-evening.jpg" alt="Emerald green Modelim evening dress" loading="lazy"><div class="cap"><h3 data-i18n="c_evening">Evening Dresses</h3><p data-i18n="c_evening_p">Refined gowns that light up the night.</p><span class="go" data-i18n="view_col">View collection →</span></div></a>
+    <a class="col-card rv" href="#dresses" data-filter-link="quince"><img src="assets/dress-01.jpg" alt="Silver quinceañera ballgown by Modelim" loading="lazy"><div class="cap"><h3 data-i18n="c_quince">Quinceañera Dresses</h3><p data-i18n="c_quince_p">Fairytale volume for a once-in-a-lifetime celebration.</p><span class="go" data-i18n="view_col">View collection →</span></div></a>
+    <a class="col-card rv" href="#dresses" data-filter-link="gala"><img src="assets/red-gala.jpg" alt="Red Modelim gala gown" loading="lazy"><div class="cap"><h3 data-i18n="c_gala">Gala Dresses</h3><p data-i18n="c_gala_p">Grand entrances, couture presence.</p><span class="go" data-i18n="view_col">View collection →</span></div></a>
+    <a class="col-card rv" href="#dresses" data-filter-link="special"><img src="assets/champagne-trio.jpg" alt="Champagne special-occasion dresses by Modelim" loading="lazy"><div class="cap"><h3 data-i18n="c_special">Special Occasion Dresses</h3><p data-i18n="c_special_p">Engagements, celebrations and artistic performances.</p><span class="go" data-i18n="view_col">View collection →</span></div></a>
+    <a class="col-card rv" href="#dresses" data-filter-link="baptism"><img src="assets/white-gown.jpg" alt="White celebration dress by Modelim" loading="lazy"><div class="cap"><h3 data-i18n="c_baptism">Baptism &amp; Celebration Outfits</h3><p data-i18n="c_baptism_p">Soft, luminous looks for family celebrations.</p><span class="go" data-i18n="view_col">View collection →</span></div></a>
+  </div>
+</div></section>
+
+<!-- FEATURED GALLERY -->
+<section class="sec"><div class="wrap">
+  <div class="sec-head rv">
+    <p class="eyebrow" data-i18n="feat_eyebrow">Nos collections en images</p>
+    <h2 data-i18n-html="feat_h2">The Dresses, <em>in Pictures</em></h2>
+    <p data-i18n="feat_p">Real Modelim creations, photographed as they are. Tap any image to see the full dress.</p>
+  </div>
+  <div class="feat" id="featGrid">
+    <figure class="tall rv"><img src="assets/dress-05.jpg" alt="Lilac Modelim ballgown with puff sleeves" loading="lazy"></figure>
+    <figure class="rv"><img src="assets/bride-veil.jpg" alt="Modelim bride wearing a veil" loading="lazy"></figure>
+    <figure class="tall rv"><img src="assets/dress-08.jpg" alt="Lace mermaid wedding dress by Modelim" loading="lazy"></figure>
+    <figure class="rv"><img src="assets/green-detail.jpg" alt="Embroidered bodice detail of a green Modelim gown" loading="lazy"></figure>
+    <figure class="rv"><img src="assets/dress-02.jpg" alt="Purple Modelim couture ballgown" loading="lazy"></figure>
+    <figure class="wide rv"><img src="assets/bridal-group.jpg" alt="Bride and bridesmaids in Modelim dresses" loading="lazy"></figure>
+    <figure class="rv"><img src="assets/champagne-gown.jpg" alt="Champagne Modelim gown with flowing train" loading="lazy"></figure>
+    <figure class="rv"><img src="assets/dress-04.jpg" alt="Emerald Modelim couture gown" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<!-- FULL GALLERY / COLLECTION PAGES -->
+<section class="sec" id="dresses" style="background:var(--blush)"><div class="wrap">
+  <div class="sec-head center rv">
+    <p class="eyebrow" data-i18n="gal_eyebrow">Nos Robes</p>
+    <h2 data-i18n-html="gal_h2">Our Dresses, <em>Collection by Collection</em></h2>
+    <p data-i18n="gal_p">Browse by occasion. Every photograph shows the complete dress — open one to view it full-screen.</p>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filter dresses">
+    <button type="button" class="on" data-filter="all" data-i18n="f_all">All Dresses</button>
+    <button type="button" data-filter="wedding" data-i18n="c_wedding">Wedding Dresses</button>
+    <button type="button" data-filter="evening" data-i18n="c_evening">Evening Dresses</button>
+    <button type="button" data-filter="quince" data-i18n="c_quince">Quinceañera Dresses</button>
+    <button type="button" data-filter="gala" data-i18n="c_gala">Gala Dresses</button>
+    <button type="button" data-filter="special" data-i18n="f_special">Special Occasions</button>
+    <button type="button" data-filter="baptism" data-i18n="f_baptism">Baptism &amp; Celebration</button>
+  </div>
+  <div class="g-grid" id="galleryGrid"></div>
+  <p class="g-note" data-i18n="gal_note">Looking for a colour or silhouette you don't see here? New creations arrive in boutique all year — ask us on WhatsApp.</p>
+</div></section>
+
+<!-- OCCASIONS -->
+<section class="sec" id="occasions"><div class="wrap">
+  <div class="sec-head center rv">
+    <p class="eyebrow" data-i18n="occ_eyebrow">Chaque moment d'exception</p>
+    <h2 data-i18n-html="occ_h2">The Perfect Dress for <em>Every Occasion</em></h2>
+  </div>
+  <div class="occ">
+    <article class="rv"><div class="im"><img src="assets/dress-10.jpg" alt="White wedding ballgown" loading="lazy"></div><div class="tx"><h3 data-i18n="o_wedding">Weddings</h3><p data-i18n="o_wedding_p">The dress of your life, selected or created to measure around your inspiration.</p></div></article>
+    <article class="rv"><div class="im"><img src="assets/dress-20.jpg" alt="Champagne engagement dress" loading="lazy"></div><div class="tx"><h3 data-i18n="o_engage">Engagement Celebrations</h3><p data-i18n="o_engage_p">Radiant silhouettes for the first chapter of your story.</p></div></article>
+    <article class="rv"><div class="im"><img src="assets/dress-06.jpg" alt="Pink quinceañera ballgown" loading="lazy"></div><div class="tx"><h3 data-i18n="o_quince">Quinceañeras</h3><p data-i18n="o_quince_p">Princess volume and sparkle for her fifteenth year.</p></div></article>
+    <article class="rv"><div class="im"><img src="assets/dress-16.jpg" alt="Red gala dresses" loading="lazy"></div><div class="tx"><h3 data-i18n="o_gala">Gala Evenings</h3><p data-i18n="o_gala_p">Couture presence for red carpets and grand soirées.</p></div></article>
+    <article class="rv"><div class="im"><img src="assets/dress-22.jpg" alt="White celebration dress" loading="lazy"></div><div class="tx"><h3 data-i18n="o_baptism">Baptisms</h3><p data-i18n="o_baptism_p">Luminous, graceful outfits for a precious family day.</p></div></article>
+    <article class="rv"><div class="im"><img src="assets/dress-14.jpg" alt="Emerald special-event dresses" loading="lazy"></div><div class="tx"><h3 data-i18n="o_events">Special Events</h3><p data-i18n="o_events_p">Artistic performances and celebrations that deserve a statement.</p></div></article>
+  </div>
+</div></section>
+
+<!-- FAMILY STORY -->
+<section class="sec story" id="story"><div class="wrap split">
+  <div class="rv">
+    <p class="eyebrow" data-i18n="story_eyebrow">Notre histoire</p>
+    <h2 data-i18n-html="story_h2">Family Passion. Beautiful Creations. <em>Unforgettable Moments.</em></h2>
+    <p data-i18n="story_p1">Behind Modelim Bruxelles stands one family: mum, dad and their sons, gathered around a single passion for haute couture. Each robe is chosen or created with love, and each client is welcomed like a guest of honour.</p>
+    <p data-i18n="story_p2">From the accessible dream to the truly exceptional, the house dresses every budget without compromising on style — because elegance belongs to every woman, on the day that matters most to her.</p>
+    <blockquote data-i18n="story_quote">“At Modelim, every client is welcomed as a guest of honour.”</blockquote>
+  </div>
+  <div class="ph rv"><img src="assets/storefront.jpg" alt="Modelim Bruxelles boutique storefront with pink sign, Rue de Brabant" loading="lazy"></div>
+</div></section>
+
+<!-- WHY CHOOSE -->
+<section class="sec"><div class="wrap">
+  <div class="sec-head center rv">
+    <p class="eyebrow" data-i18n="why_eyebrow">L'expérience Modelim</p>
+    <h2 data-i18n-html="why_h2">Why Choose <em>Modelim?</em></h2>
+  </div>
+  <div class="why-grid rv">
+    <article><span class="n">01</span><h3 data-i18n="w1">Personalised Attention</h3><p data-i18n="w1p">A private fitting, honest advice, and time taken for you alone.</p></article>
+    <article><span class="n">02</span><h3 data-i18n="w2">Carefully Selected Collections</h3><p data-i18n="w2p">Each dress is chosen or created by the family, with love.</p></article>
+    <article><span class="n">03</span><h3 data-i18n="w3">Every Occasion</h3><p data-i18n="w3p">Weddings, quinceañeras, galas, baptisms and performances.</p></article>
+    <article><span class="n">04</span><h3 data-i18n="w4">A Welcoming Family Boutique</h3><p data-i18n="w4p">Mum, dad and their sons — one team, one passion.</p></article>
+    <article><span class="n">05</span><h3 data-i18n="w5">Every Budget</h3><p data-i18n="w5p">From the accessible dream to the exceptional, no compromise on style.</p></article>
+    <article><span class="n">06</span><h3 data-i18n="w6">Made to Measure</h3><p data-i18n="w6p">Creations shaped around your inspiration and your wishes.</p></article>
+  </div>
+</div></section>
+
+<!-- TESTIMONIALS -->
+<section class="sec testi"><div class="wrap">
+  <div class="sec-head center rv">
+    <p class="eyebrow" data-i18n="testi_eyebrow">Elles nous aiment</p>
+    <h2 data-i18n-html="testi_h2">Words From <em>Our Clients</em></h2>
+  </div>
+  <div class="testi-grid">
+    <article class="rv"><div class="stars" aria-label="5 stars">★★★★★</div>
+      <blockquote data-i18n="t1">“Thank you Modelim for this incredible dress — I felt like a princess.”</blockquote>
+      <cite>Sophie L.</cite></article>
+    <article class="rv"><div class="stars" aria-label="5 stars">★★★★★</div>
+      <blockquote data-i18n="t2">“I found the perfect dress for my evening! The made-to-measure service is exceptional and the team truly listens. I highly recommend it!”</blockquote>
+      <cite>Sarah L.</cite></article>
+  </div>
+</div></section>
+
+<!-- INSTAGRAM -->
+<section class="sec"><div class="wrap">
+  <div class="sec-head center rv">
+    <p class="eyebrow">Instagram</p>
+    <h2 data-i18n-html="ig_h2">Follow the Maison <em>@modelimbruxelles</em></h2>
+    <p data-i18n="ig_p">Our creations worn by our beautiful clients, highlights in boutique, and the world of Modelim day by day. Get inspired, share, and join our community.</p>
+  </div>
+  <div class="ig-grid rv">
+    <a href="https://www.instagram.com/modelimbruxelles/" target="_blank" rel="noopener"><img src="assets/dress-07.jpg" alt="Blush Modelim ballgown on Instagram" loading="lazy"></a>
+    <a href="https://www.instagram.com/modelimbruxelles/" target="_blank" rel="noopener"><img src="assets/dress-11.jpg" alt="Champagne Modelim ballgown on Instagram" loading="lazy"></a>
+    <a href="https://www.instagram.com/modelimbruxelles/" target="_blank" rel="noopener"><img src="assets/dress-13.jpg" alt="Champagne Modelim dresses on Instagram" loading="lazy"></a>
+    <a href="https://www.instagram.com/modelimbruxelles/" target="_blank" rel="noopener"><img src="assets/dress-15.jpg" alt="Navy Modelim dresses on Instagram" loading="lazy"></a>
+    <a href="https://www.instagram.com/modelimbruxelles/" target="_blank" rel="noopener"><img src="assets/dress-19.jpg" alt="Red Modelim dresses on Instagram" loading="lazy"></a>
+    <a href="https://www.instagram.com/modelimbruxelles/" target="_blank" rel="noopener"><img src="assets/dress-09.jpg" alt="White Modelim ballgown on Instagram" loading="lazy"></a>
+  </div>
+  <p style="text-align:center;margin-top:34px"><a class="btn ghost" href="https://www.instagram.com/modelimbruxelles/" target="_blank" rel="noopener" data-i18n="ig_cta">Follow on Instagram</a></p>
+</div></section>
+
+<!-- APPOINTMENT -->
+<section class="sec appt" id="appointment"><div class="wrap appt-grid">
+  <div class="rv" id="contact">
+    <p class="eyebrow" style="color:#f2a9c6" data-i18n="appt_eyebrow">Rendez-vous essayage</p>
+    <h2 data-i18n-html="appt_h2">Your Perfect Dress <em>Is Waiting.</em></h2>
+    <p data-i18n="appt_p">Let us help you find the perfect look for your next unforgettable occasion. For a personalised experience, we recommend booking before your visit — choose the slot that suits you.</p>
+    <div class="contact-rows">
+      <div><small data-i18n="c_address">Boutique</small><a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+de+Brabant+200,+1030+Bruxelles" target="_blank" rel="noopener">Rue de Brabant 200, 1030 Bruxelles</a></div>
+      <div><small data-i18n="c_phone">Phone / WhatsApp</small><a href="tel:+32472580626">+32 472 58 06 26</a></div>
+      <div><small>Email</small><a href="mailto:modelimbruxelles@gmail.com">modelimbruxelles@gmail.com</a></div>
+      <div><small data-i18n="c_hours">Opening Hours</small><span data-i18n="hours">Monday 11:00 – 19:30 · Tuesday to Sunday 10:00 – 19:30</span></div>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn light" href="https://calendly.com/modelimbruxelles/30min" target="_blank" rel="noopener" data-i18n="calendly">Book Online (Calendly)</a>
+      <a class="btn ghost" style="color:#fff;border-color:#f2a9c6" href="https://wa.me/32472580626?text=Bonjour%20Modelim%20Bruxelles%2C%20je%20souhaiterais%20prendre%20rendez-vous%20pour%20un%20essayage." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+  <form class="card rv" id="apptForm" novalidate>
+    <h3 data-i18n="form_h">Request an Appointment</h3>
+    <p class="hint" data-i18n="form_hint">Tell us about your moment — your request opens in WhatsApp, ready to send to the boutique.</p>
+    <div class="f-grid">
+      <div><label for="f-name" data-i18n="f_name">Your Name *</label><input id="f-name" name="name" required autocomplete="name" data-i18n-ph="f_name_ph" placeholder="First and last name"></div>
+      <div><label for="f-phone" data-i18n="f_phone">Phone *</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+32 ..."></div>
+      <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+      <div><label for="f-date" data-i18n="f_date">Preferred Date</label><input id="f-date" name="date" type="date"></div>
+      <div class="full"><label for="f-occ" data-i18n="f_occ">Occasion</label>
+        <select id="f-occ" name="occasion">
+          <option data-i18n="o_wedding">Weddings</option><option data-i18n="c_evening">Evening Dresses</option>
+          <option data-i18n="o_quince">Quinceañeras</option><option data-i18n="o_gala">Gala Evenings</option>
+          <option data-i18n="o_baptism">Baptisms</option><option data-i18n="o_events">Special Events</option>
+        </select></div>
+      <div class="full"><label for="f-msg" data-i18n="f_msg">Your Message</label>
+        <textarea id="f-msg" name="message" data-i18n-ph="f_msg_ph" placeholder="Colours, style, budget, inspiration…"></textarea></div>
+    </div>
+    <div class="form-actions">
+      <button class="btn" type="submit" data-i18n="f_send_wa">Send via WhatsApp</button>
+      <button class="btn ghost" type="button" id="sendMail" data-i18n="f_send_mail">Send by Email</button>
+    </div>
+    <p class="form-msg" id="formMsg" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <a class="logo" href="#top"><img src="assets/logo.jpg" alt="Modelim Bruxelles logo"></a>
+      <p data-i18n="foot_about">A family-run Brussels boutique for wedding, evening, quinceañera, gala and special-occasion dresses — elegance made to measure.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/modelimbruxelles/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=100065172466050" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/@modelim.bruxelles" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.snapchat.com/@modelimbxl" target="_blank" rel="noopener">Snapchat</a>
+      </div>
+    </div>
+    <div><h4 data-i18n="foot_nav">Explore</h4><ul>
+      <li><a href="#top" data-i18n="nav_home">Home</a></li>
+      <li><a href="#about" data-i18n="nav_about">About Us</a></li>
+      <li><a href="#dresses" data-i18n="nav_dresses">Our Dresses</a></li>
+      <li><a href="#occasions" data-i18n="nav_occasions">Special Occasions</a></li>
+      <li><a href="#appointment" data-i18n="book">Book an Appointment</a></li>
+    </ul></div>
+    <div><h4 data-i18n="foot_col">Collections</h4><ul>
+      <li><a href="#dresses" data-filter-link="wedding" data-i18n="c_wedding">Wedding Dresses</a></li>
+      <li><a href="#dresses" data-filter-link="evening" data-i18n="c_evening">Evening Dresses</a></li>
+      <li><a href="#dresses" data-filter-link="quince" data-i18n="c_quince">Quinceañera Dresses</a></li>
+      <li><a href="#dresses" data-filter-link="gala" data-i18n="c_gala">Gala Dresses</a></li>
+      <li><a href="#dresses" data-filter-link="baptism" data-i18n="c_baptism">Baptism &amp; Celebration Outfits</a></li>
+    </ul></div>
+    <div><h4>Contact</h4><ul>
+      <li>Rue de Brabant 200, 1030 Bruxelles</li>
+      <li><a href="tel:+32472580626">+32 472 58 06 26</a></li>
+      <li><a href="mailto:modelimbruxelles@gmail.com">modelimbruxelles@gmail.com</a></li>
+      <li data-i18n="hours">Monday 11:00 – 19:30 · Tuesday to Sunday 10:00 – 19:30</li>
+      <li><a href="https://modelimbruxelles.com/" target="_blank" rel="noopener">modelimbruxelles.com</a></li>
+    </ul></div>
+  </div>
+  <div class="foot-bar">
+    <span>© <span id="year"></span> Modelim Bruxelles. <span data-i18n="rights">All rights reserved.</span></span>
+    <span data-i18n="foot_tag">L'élégance sur-mesure pour chaque moment d'exception.</span>
+  </div>
+</div></footer>
+
+<dialog id="lightbox" aria-label="Dress viewer"><div class="lb-in">
+  <img id="lbImg" src="assets/dress-03.jpg" alt="Modelim dress full view">
+  <div class="lb-bar">
+    <button type="button" id="lbPrev" aria-label="Previous">←</button>
+    <span id="lbCount"></span>
+    <button type="button" id="lbNext" aria-label="Next">→</button>
+    <button type="button" id="lbClose" data-i18n="close">Close ✕</button>
+  </div>
+</div></dialog>
+
+<script>
+var GALLERY=[
+ ["white-ballgown","wedding","White wedding ballgown"],["lace-bride","wedding","Lace wedding dress with bouquet"],
+ ["bride-veil","wedding","Bride wearing a veil"],["dress-08","wedding","Lace mermaid wedding dress"],
+ ["dress-09","wedding","White ballgown with puff sleeves"],["dress-10","wedding","White wedding ballgown in boutique"],
+ ["dress-24","wedding","White bridal dress"],
+ ["emerald-evening","evening","Emerald evening dress"],["green-detail","evening","Embroidered green gown detail"],
+ ["dress-14","evening","Emerald evening dresses"],["dress-15","evening","Navy evening dresses"],
+ ["dress-17","evening","Navy mermaid evening dress"],["dress-21","evening","Gold evening dresses"],
+ ["dress-01","quince","Silver quinceañera ballgown"],["dress-03","quince","Champagne grand ballgown"],
+ ["dress-05","quince","Lilac ballgown with puff sleeves"],["dress-06","quince","Pink quinceañera ballgown"],
+ ["dress-07","quince","Blush ballgown"],["dress-11","quince","Champagne ballgown"],
+ ["red-gala","gala","Red gala gown"],["dress-02","gala","Purple couture ballgown"],
+ ["dress-04","gala","Emerald couture gown"],["dress-12","gala","Red gala dresses"],
+ ["dress-16","gala","Red gala gowns"],["dress-19","gala","Red evening gowns"],
+ ["champagne-gown","special","Champagne gown with train"],["champagne-trio","special","Champagne occasion dresses"],
+ ["dress-13","special","Champagne celebration dresses"],["dress-20","special","Champagne engagement dress"],
+ ["bridal-group","special","Bride and bridesmaids"],
+ ["white-gown","baptism","White celebration dress"],["dress-18","baptism","White baptism celebration dress"],
+ ["dress-22","baptism","White family celebration dress"]
+];
+var grid=document.getElementById('galleryGrid');
+GALLERY.forEach(function(g){
+  var f=document.createElement('figure');f.dataset.cat=g[1];f.className='rv in';
+  f.innerHTML='<img src="assets/'+g[0]+'.jpg" alt="'+g[2]+' — Modelim Bruxelles" loading="lazy">';
+  grid.appendChild(f);
+});
+/* marquee */
+var words=["Mariages","Quinceañeras","Soirées de Gala","Baptêmes","Robes de Soirée","Sur-Mesure","Bruxelles"];
+var seq=words.concat(words).map(function(w){return '<span>'+w+' ✦</span>'}).join('');
+document.getElementById('marquee').innerHTML=seq+seq;
+/* filters */
+function setFilter(cat){
+  document.querySelectorAll('#filters button').forEach(function(b){b.classList.toggle('on',b.dataset.filter===cat)});
+  document.querySelectorAll('#galleryGrid figure').forEach(function(f){
+    f.classList.toggle('hide',cat!=='all'&&f.dataset.cat!==cat);
+  });
+}
+document.getElementById('filters').addEventListener('click',function(e){
+  if(e.target.dataset.filter)setFilter(e.target.dataset.filter);
+});
+document.querySelectorAll('[data-filter-link]').forEach(function(a){
+  a.addEventListener('click',function(){setFilter(a.dataset.filterLink)});
+});
+/* mobile nav */
+var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+burger.addEventListener('click',function(){
+  var open=nav.classList.toggle('open');burger.setAttribute('aria-expanded',open);
+});
+nav.addEventListener('click',function(){nav.classList.remove('open')});
+/* lightbox */
+var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),
+    lbCount=document.getElementById('lbCount'),lbList=[],lbIdx=0;
+function openLb(img){
+  var figs=[].slice.call(document.querySelectorAll('#featGrid figure, #galleryGrid figure:not(.hide)'));
+  lbList=figs.map(function(f){return f.querySelector('img')});
+  lbIdx=Math.max(0,lbList.indexOf(img));showLb();
+  if(!lb.open)lb.showModal();
+}
+function showLb(){
+  lbImg.src=lbList[lbIdx].src;lbImg.alt=lbList[lbIdx].alt;
+  lbCount.textContent=(lbIdx+1)+' / '+lbList.length;
+}
+document.addEventListener('click',function(e){
+  var fig=e.target.closest('#featGrid figure, #galleryGrid figure');
+  if(fig)openLb(fig.querySelector('img'));
+});
+document.getElementById('lbPrev').onclick=function(){lbIdx=(lbIdx-1+lbList.length)%lbList.length;showLb()};
+document.getElementById('lbNext').onclick=function(){lbIdx=(lbIdx+1)%lbList.length;showLb()};
+document.getElementById('lbClose').onclick=function(){lb.close()};
+lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('lb-in'))lb.close()});
+document.addEventListener('keydown',function(e){
+  if(!lb.open)return;
+  if(e.key==='ArrowLeft')document.getElementById('lbPrev').click();
+  if(e.key==='ArrowRight')document.getElementById('lbNext').click();
+});
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(en){
+  if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}
+})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+/* appointment form -> WhatsApp / email */
+var formMsg=document.getElementById('formMsg');
+function apptText(){
+  var v=function(id){return document.getElementById(id).value.trim()};
+  var lines=['Bonjour Modelim Bruxelles, je souhaiterais prendre rendez-vous pour un essayage.'];
+  if(v('f-name'))lines.push('Nom : '+v('f-name'));
+  if(v('f-phone'))lines.push('Téléphone : '+v('f-phone'));
+  if(v('f-email'))lines.push('Email : '+v('f-email'));
+  if(v('f-date'))lines.push('Date souhaitée : '+v('f-date'));
+  lines.push('Occasion : '+document.getElementById('f-occ').value);
+  if(v('f-msg'))lines.push('Message : '+v('f-msg'));
+  return lines.join('\n');
+}
+function validForm(){
+  var ok=document.getElementById('f-name').value.trim()&&document.getElementById('f-phone').value.trim();
+  formMsg.textContent=ok?'':I18N[cur].form_err;
+  return ok;
+}
+document.getElementById('apptForm').addEventListener('submit',function(e){
+  e.preventDefault();if(!validForm())return;
+  window.open('https://wa.me/32472580626?text='+encodeURIComponent(apptText()),'_blank');
+  formMsg.textContent=I18N[cur].form_ok;
+});
+document.getElementById('sendMail').addEventListener('click',function(){
+  if(!validForm())return;
+  location.href='mailto:modelimbruxelles@gmail.com?subject='+encodeURIComponent('Rendez-vous essayage — Modelim Bruxelles')+'&body='+encodeURIComponent(apptText());
+  formMsg.textContent=I18N[cur].form_ok;
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+
+/* ============ TRANSLATOR FR / EN / NL ============ */
+var I18N={
+en:{form_err:"Please add your name and phone number so the boutique can reach you.",form_ok:"Thank you! Your request is ready — just press send in the window that opened."},
+fr:{
+ announce:"Essayages privés sur rendez-vous · Rue de Brabant 200, Bruxelles",
+ nav_home:"Accueil",nav_about:"À Propos",nav_dresses:"Nos Robes",nav_wedding:"Mariée",nav_evening:"Soirée",nav_occasions:"Occasions Spéciales",nav_contact:"Contact",book:"Prendre Rendez-vous",
+ hero_eyebrow:"Modelim Bruxelles · Maison de robes",
+ hero_h1:"L'élégance sur-mesure pour <em>chaque moment d'exception.</em>",
+ hero_sub:"Découvrez nos créations uniques pour chaque occasion spéciale de votre vie, faites selon vos inspirations et vos envies.",
+ hero_cta1:"Découvrir Nos Collections",stat_clients:"Clientes satisfaites",stat_creations:"Nos créations",stat_open:"Ouvert tous les jours",
+ badge_top:"Sur-mesure",badge_main:"Créé à Bruxelles, pour vous",
+ about_eyebrow:"À propos",about_h2:"Plus qu'une boutique, <em>une passion familiale pour l'élégance.</em>",
+ about_p1:"Modelim Bruxelles, c'est avant tout une aventure familiale née de la passion pour la haute couture et l'élégance. Depuis plusieurs années, notre maison habille les moments les plus précieux : mariages, Quinceañeras, soirées de gala, baptêmes, représentations artistiques…",
+ about_p2:"Chaque robe est soigneusement sélectionnée ou créée avec amour par une équipe soudée : la maman, le papa et les fils, réunis autour de la même exigence de qualité et de service. Du rêve accessible à l'exceptionnel, nos collections s'adressent à tous les budgets, sans jamais faire de compromis sur le style.",
+ tick1:"Chaque cliente accueillie comme une invitée d'honneur",tick2:"Des créations sur-mesure, selon vos inspirations",tick3:"Des styles pour chaque occasion et chaque budget",about_cta:"Découvrir Notre Histoire",
+ col_eyebrow:"Nos collections",col_h2:"Explorez Nos <em>Collections</em>",col_p:"Six univers de robes, une promesse : la silhouette qui rendra votre moment inoubliable.",
+ c_wedding:"Robes de Mariée",c_wedding_p:"Dentelle, tulle et silhouettes intemporelles pour votre jour.",
+ c_evening:"Robes de Soirée",c_evening_p:"Des robes raffinées qui illuminent la nuit.",
+ c_quince:"Robes Quinceañera",c_quince_p:"Un volume de conte de fées pour une célébration unique.",
+ c_gala:"Robes de Gala",c_gala_p:"Entrées grandioses, présence couture.",
+ c_special:"Robes d'Occasion",c_special_p:"Fiançailles, célébrations et représentations artistiques.",
+ c_baptism:"Baptême & Célébrations",c_baptism_p:"Des looks doux et lumineux pour les fêtes de famille.",
+ view_col:"Voir la collection →",
+ feat_eyebrow:"Nos collections en images",feat_h2:"Les Robes, <em>en Images</em>",feat_p:"De vraies créations Modelim, photographiées telles quelles. Touchez une image pour voir la robe entière.",
+ gal_eyebrow:"Nos Robes",gal_h2:"Nos Robes, <em>Collection par Collection</em>",gal_p:"Parcourez par occasion. Chaque photo montre la robe complète — ouvrez-la en plein écran.",
+ f_all:"Toutes les Robes",f_special:"Occasions Spéciales",f_baptism:"Baptême & Célébration",
+ gal_note:"Vous cherchez une couleur ou une silhouette absente ici ? De nouvelles créations arrivent toute l'année — demandez-nous sur WhatsApp.",
+ occ_eyebrow:"Chaque moment d'exception",occ_h2:"La Robe Parfaite pour <em>Chaque Occasion</em>",
+ o_wedding:"Mariages",o_wedding_p:"La robe de votre vie, sélectionnée ou créée sur-mesure selon vos inspirations.",
+ o_engage:"Fiançailles",o_engage_p:"Des silhouettes rayonnantes pour le premier chapitre de votre histoire.",
+ o_quince:"Quinceañeras",o_quince_p:"Volume princesse et éclat pour ses quinze ans.",
+ o_gala:"Soirées de Gala",o_gala_p:"Une présence couture pour tapis rouges et grandes soirées.",
+ o_baptism:"Baptêmes",o_baptism_p:"Des tenues lumineuses et gracieuses pour un jour de famille précieux.",
+ o_events:"Événements Spéciaux",o_events_p:"Représentations artistiques et célébrations qui méritent une déclaration.",
+ story_eyebrow:"Notre histoire",story_h2:"Passion Familiale. Belles Créations. <em>Moments Inoubliables.</em>",
+ story_p1:"Derrière Modelim Bruxelles, une famille : la maman, le papa et les fils, réunis autour d'une même passion pour la haute couture. Chaque robe est choisie ou créée avec amour, et chaque cliente est accueillie comme une invitée d'honneur.",
+ story_p2:"Du rêve accessible à l'exceptionnel, la maison habille tous les budgets sans compromis sur le style — parce que l'élégance appartient à chaque femme, le jour qui compte le plus pour elle.",
+ story_quote:"« Chez Modelim, chaque cliente est accueillie comme une invitée d'honneur. »",
+ why_eyebrow:"L'expérience Modelim",why_h2:"Pourquoi Choisir <em>Modelim ?</em>",
+ w1:"Attention Personnalisée",w1p:"Un essayage privé, des conseils honnêtes, du temps rien que pour vous.",
+ w2:"Collections Sélectionnées avec Soin",w2p:"Chaque robe est choisie ou créée par la famille, avec amour.",
+ w3:"Chaque Occasion",w3p:"Mariages, quinceañeras, galas, baptêmes et représentations.",
+ w4:"Une Boutique Familiale Chaleureuse",w4p:"La maman, le papa et les fils — une équipe, une passion.",
+ w5:"Tous les Budgets",w5p:"Du rêve accessible à l'exceptionnel, sans compromis sur le style.",
+ w6:"Sur-Mesure",w6p:"Des créations façonnées selon vos inspirations et vos envies.",
+ testi_eyebrow:"Elles nous aiment",testi_h2:"Les Mots de <em>Nos Clientes</em>",
+ t1:"« Merci à Modelim pour cette robe incroyable, j'ai eu l'impression d'être une princesse. »",
+ t2:"« J'ai trouvé la robe parfaite pour ma soirée ! Le service sur-mesure est exceptionnel et l'équipe est très à l'écoute. Je recommande vivement ! »",
+ ig_h2:"Suivez la Maison <em>@modelimbruxelles</em>",
+ ig_p:"Découvrez nos créations portées par nos magnifiques clientes, les moments forts en boutique et l'univers de la maison Modelim au fil des jours. Inspirez-vous, partagez, et rejoignez notre communauté sur Instagram !",
+ ig_cta:"Suivre sur Instagram",
+ appt_eyebrow:"Rendez-vous essayage",appt_h2:"Votre Robe Parfaite <em>Vous Attend.</em>",
+ appt_p:"Laissez-nous vous aider à trouver le look parfait pour votre prochaine occasion inoubliable. Pour une expérience personnalisée, nous vous recommandons de prendre rendez-vous avant votre visite — choisissez le créneau qui vous convient !",
+ c_address:"Boutique",c_phone:"Téléphone / WhatsApp",c_hours:"Heures d'ouverture",
+ hours:"Lundi 11h – 19h30 · Mardi à dimanche 10h – 19h30",calendly:"Réserver en Ligne (Calendly)",
+ form_h:"Demander un Rendez-vous",form_hint:"Parlez-nous de votre moment — votre demande s'ouvre dans WhatsApp, prête à envoyer à la boutique.",
+ f_name:"Votre Nom *",f_name_ph:"Prénom et nom",f_phone:"Téléphone *",f_date:"Date Souhaitée",f_occ:"Occasion",f_msg:"Votre Message",f_msg_ph:"Couleurs, style, budget, inspiration…",
+ f_send_wa:"Envoyer via WhatsApp",f_send_mail:"Envoyer par Email",
+ form_err:"Ajoutez votre nom et votre téléphone pour que la boutique puisse vous joindre.",
+ form_ok:"Merci ! Votre demande est prête — appuyez sur envoyer dans la fenêtre ouverte.",
+ foot_about:"Boutique familiale bruxelloise de robes de mariée, de soirée, quinceañera, gala et d'occasion — l'élégance sur-mesure.",
+ foot_nav:"Explorer",foot_col:"Collections",rights:"Tous droits réservés.",
+ foot_tag:"L'élégance sur-mesure pour chaque moment d'exception.",close:"Fermer ✕"
+},
+nl:{
+ announce:"Privépassessies op afspraak · Brabantstraat 200, Brussel",
+ nav_home:"Home",nav_about:"Over Ons",nav_dresses:"Onze Jurken",nav_wedding:"Bruid",nav_evening:"Avond",nav_occasions:"Speciale Gelegenheden",nav_contact:"Contact",book:"Afspraak Maken",
+ hero_eyebrow:"Modelim Bruxelles · Jurkenhuis",
+ hero_h1:"Elegantie op maat voor <em>uw mooiste momenten.</em>",
+ hero_sub:"Ontdek prachtige jurken die elke speciale gelegenheid onvergetelijk maken. Vind de perfecte stijl voor uw dierbaarste momenten bij Modelim Bruxelles.",
+ hero_cta1:"Ontdek Onze Collectie",stat_clients:"Tevreden klanten",stat_creations:"Onze creaties",stat_open:"Elke dag open",
+ badge_top:"Op maat",badge_main:"Gemaakt in Brussel, voor u",
+ about_eyebrow:"Over Modelim",about_h2:"Meer dan een boetiek, <em>een familiepassie voor elegantie.</em>",
+ about_p1:"Modelim Bruxelles is bovenal een familieavontuur, geboren uit passie voor haute couture en elegantie. Al jaren kleedt ons huis de dierbaarste momenten: bruiloften, quinceañera's, gala-avonden, dopen en artistieke optredens.",
+ about_p2:"Elke jurk wordt zorgvuldig geselecteerd of met liefde gemaakt door een hecht team — mama, papa en hun zonen — verenigd door dezelfde eis van kwaliteit en service. Van de toegankelijke droom tot het uitzonderlijke: onze collecties verwelkomen elk budget, zonder ooit in te leveren op stijl.",
+ tick1:"Elke klant verwelkomd als eregast",tick2:"Creaties op maat, naar uw inspiratie",tick3:"Stijlen voor elke gelegenheid en elk budget",about_cta:"Ontdek Ons Verhaal",
+ col_eyebrow:"Onze collecties",col_h2:"Ontdek Onze <em>Collecties</em>",col_p:"Zes jurkenwerelden, één belofte: het silhouet dat uw moment onvergetelijk maakt.",
+ c_wedding:"Bruidsjurken",c_wedding_p:"Kant, tule en tijdloze silhouetten voor uw dag.",
+ c_evening:"Avondjurken",c_evening_p:"Verfijnde jurken die de nacht verlichten.",
+ c_quince:"Quinceañera-jurken",c_quince_p:"Sprookjesvolume voor een eenmalige viering.",
+ c_gala:"Galajurken",c_gala_p:"Grootse entrees, couture-uitstraling.",
+ c_special:"Gelegenheidsjurken",c_special_p:"Verlovingen, vieringen en artistieke optredens.",
+ c_baptism:"Doop & Vieringen",c_baptism_p:"Zachte, stralende looks voor familiefeesten.",
+ view_col:"Bekijk collectie →",
+ feat_eyebrow:"Onze collecties in beeld",feat_h2:"De Jurken, <em>in Beeld</em>",feat_p:"Echte Modelim-creaties, gefotografeerd zoals ze zijn. Tik op een afbeelding om de volledige jurk te zien.",
+ gal_eyebrow:"Onze Jurken",gal_h2:"Onze Jurken, <em>Collectie per Collectie</em>",gal_p:"Blader per gelegenheid. Elke foto toont de complete jurk — open ze op volledig scherm.",
+ f_all:"Alle Jurken",f_special:"Speciale Gelegenheden",f_baptism:"Doop & Viering",
+ gal_note:"Zoekt u een kleur of silhouet dat hier ontbreekt? Het hele jaar komen er nieuwe creaties binnen — vraag het ons via WhatsApp.",
+ occ_eyebrow:"Elk uitzonderlijk moment",occ_h2:"De Perfecte Jurk voor <em>Elke Gelegenheid</em>",
+ o_wedding:"Bruiloften",o_wedding_p:"De jurk van uw leven, geselecteerd of op maat gemaakt naar uw inspiratie.",
+ o_engage:"Verlovingen",o_engage_p:"Stralende silhouetten voor het eerste hoofdstuk van uw verhaal.",
+ o_quince:"Quinceañera's",o_quince_p:"Prinsessenvolume en schittering voor haar vijftiende jaar.",
+ o_gala:"Gala-avonden",o_gala_p:"Couture-uitstraling voor rode lopers en grote soirées.",
+ o_baptism:"Dopen",o_baptism_p:"Stralende, gracieuze outfits voor een kostbare familiedag.",
+ o_events:"Speciale Evenementen",o_events_p:"Artistieke optredens en vieringen die een statement verdienen.",
+ story_eyebrow:"Ons verhaal",story_h2:"Familiepassie. Prachtige Creaties. <em>Onvergetelijke Momenten.</em>",
+ story_p1:"Achter Modelim Bruxelles staat één familie: mama, papa en hun zonen, verenigd rond één passie voor haute couture. Elke jurk wordt met liefde gekozen of gemaakt, en elke klant wordt verwelkomd als eregast.",
+ story_p2:"Van de toegankelijke droom tot het uitzonderlijke kleedt het huis elk budget zonder in te leveren op stijl — omdat elegantie elke vrouw toebehoort, op de dag die het meest voor haar telt.",
+ story_quote:"“Bij Modelim wordt elke klant verwelkomd als eregast.”",
+ why_eyebrow:"De Modelim-ervaring",why_h2:"Waarom Kiezen voor <em>Modelim?</em>",
+ w1:"Persoonlijke Aandacht",w1p:"Een privépassessie, eerlijk advies en tijd alleen voor u.",
+ w2:"Zorgvuldig Geselecteerde Collecties",w2p:"Elke jurk wordt met liefde gekozen of gemaakt door de familie.",
+ w3:"Elke Gelegenheid",w3p:"Bruiloften, quinceañera's, gala's, dopen en optredens.",
+ w4:"Een Warme Familieboetiek",w4p:"Mama, papa en hun zonen — één team, één passie.",
+ w5:"Elk Budget",w5p:"Van de toegankelijke droom tot het uitzonderlijke, zonder stijlverlies.",
+ w6:"Op Maat Gemaakt",w6p:"Creaties gevormd naar uw inspiratie en wensen.",
+ testi_eyebrow:"Zij houden van ons",testi_h2:"Woorden van <em>Onze Klanten</em>",
+ t1:"“Bedankt Modelim voor deze ongelooflijke jurk — ik voelde me een prinses.”",
+ t2:"“Ik vond de perfecte jurk voor mijn avond! De service op maat is uitzonderlijk en het team luistert echt. Ik beveel het van harte aan!”",
+ ig_h2:"Volg het Huis <em>@modelimbruxelles</em>",
+ ig_p:"Ontdek onze creaties gedragen door onze prachtige klanten, hoogtepunten in de boetiek en de wereld van Modelim dag na dag. Laat u inspireren, deel en word lid van onze community op Instagram!",
+ ig_cta:"Volg op Instagram",
+ appt_eyebrow:"Pasafspraak",appt_h2:"Uw Perfecte Jurk <em>Wacht op U.</em>",
+ appt_p:"Laat ons u helpen de perfecte look te vinden voor uw volgende onvergetelijke gelegenheid. Voor een persoonlijke ervaring raden wij aan vóór uw bezoek een afspraak te maken — kies het moment dat u past!",
+ c_address:"Boetiek",c_phone:"Telefoon / WhatsApp",c_hours:"Openingsuren",
+ hours:"Maandag 11:00 – 19:30 · Dinsdag tot zondag 10:00 – 19:30",calendly:"Online Boeken (Calendly)",
+ form_h:"Vraag een Afspraak Aan",form_hint:"Vertel ons over uw moment — uw aanvraag opent in WhatsApp, klaar om naar de boetiek te sturen.",
+ f_name:"Uw Naam *",f_name_ph:"Voor- en achternaam",f_phone:"Telefoon *",f_date:"Gewenste Datum",f_occ:"Gelegenheid",f_msg:"Uw Bericht",f_msg_ph:"Kleuren, stijl, budget, inspiratie…",
+ f_send_wa:"Verstuur via WhatsApp",f_send_mail:"Verstuur per E-mail",
+ form_err:"Voeg uw naam en telefoonnummer toe zodat de boetiek u kan bereiken.",
+ form_ok:"Bedankt! Uw aanvraag is klaar — druk op verzenden in het geopende venster.",
+ foot_about:"Een Brusselse familieboetiek voor bruids-, avond-, quinceañera-, gala- en gelegenheidsjurken — elegantie op maat.",
+ foot_nav:"Ontdek",foot_col:"Collecties",rights:"Alle rechten voorbehouden.",
+ foot_tag:"Elegantie op maat voor elk uitzonderlijk moment.",close:"Sluiten ✕"
+}};
+/* capture English defaults from the page itself */
+document.querySelectorAll('[data-i18n]').forEach(function(el){I18N.en[el.dataset.i18n]=el.textContent.trim()});
+document.querySelectorAll('[data-i18n-html]').forEach(function(el){I18N.en[el.dataset.i18nHtml]=el.innerHTML});
+document.querySelectorAll('[data-i18n-ph]').forEach(function(el){I18N.en[el.dataset.i18nPh]=el.placeholder});
+var cur='en';
+function setLang(l){
+  cur=l;document.documentElement.lang=l;
+  document.querySelectorAll('[data-i18n]').forEach(function(el){
+    var t=I18N[l][el.dataset.i18n];if(t!=null)el.textContent=t;
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(function(el){
+    var t=I18N[l][el.dataset.i18nHtml];if(t!=null)el.innerHTML=t;
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(function(el){
+    var t=I18N[l][el.dataset.i18nPh];if(t!=null)el.placeholder=t;
+  });
+  document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l)});
+}
+document.querySelectorAll('.lang button').forEach(function(b){
+  b.addEventListener('click',function(){setLang(b.dataset.lang)});
+});
+</script>
+</body>
+</html>
